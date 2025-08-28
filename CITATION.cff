@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this thesis, please cite it."
+title: "Application of Whale Optimization Algorithm (NSUT M.Tech Thesis)"
+authors:
+  - family-names: "Saini"
+    given-names: "Anubhav"
+    affiliation: "Netaji Subhas University of Technology (NSUT), Delhi"
+date-released: "2024-05-08"
+version: "v1.0"
+keywords:
+  - whale optimization algorithm
+  - metaheuristics
+  - random walk
+  - optimization
+type: paper
+# Fill these after pushing the repo and (optionally) creating a Zenodo record:
+# doi: ""
+# url: "https://github.com/<your-username>/<your-repo>"
